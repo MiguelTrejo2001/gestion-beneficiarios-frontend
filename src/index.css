@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.input {
+  @apply w-full border rounded-lg px-3 py-1.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-400;
+}
+
+.th {
+  @apply text-left text-gray-600 text-xs uppercase py-2;
+}
+
+.td {
+  @apply py-2 text-sm;
+}
+
+.btn {
+  @apply px-3 py-0.5 md:py-1  mt-1 md:mt-0 rounded text-sm;
+}
